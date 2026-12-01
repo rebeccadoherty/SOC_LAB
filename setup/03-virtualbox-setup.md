@@ -5,11 +5,11 @@ Note: As I have previously downloaded VirtualBox for another project, there are 
 ## Network Setup - Ubuntu VM
 
 Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
-	![Host-only network creation](../screenshots/host-only-network-creation.png)
+	![Host-only Network Creation](../screenshots/host-only-network-creation.png)
 
 Step 2: I then downloaded the Ubuntu ISO so that I could install Ubuntu onto the VM's virtual disk.
 
-Step 3a: I then created a new VM in VirtualBox named linux-victim. This will serve as the Ubuntu *****. I configured the VM with the following settings:
+Step 3a: I then created a new VM in VirtualBox named linux-victim. This will serve as the Ubuntu machine that will later be attacked. I configured the VM with the following settings:
 	- ISO Image: Ubuntu ARM64 ISO
 	- Unchecked Proceed with Unattended Installation
 	- Memory: 4096 MB
@@ -18,9 +18,28 @@ Step 3a: I then created a new VM in VirtualBox named linux-victim. This will ser
 
 Step 3b: The Ubuntu server only requires about 1-2 GB, but we opt for 4096 MB since we will have a log forwarder, web server, and a database. As for the disk, Ubuntu will only use about 5-8 GV. The rest of the disk is used for updates, logs, and the web app.
 
+![Ubuntu VM Creation](../screenshots/ubuntu-VM-creation.png)
+
 Step 4: With the first adapter attached to NAT, the VM is able to access the Internet in order to download updates and the Splunk forwarder. The second adapter I attached to the host-only network I created previously so that the VM is on a private network with my device and my other VMs, which will keep any of my simulated attacks from affecting my actual network and allows logs to go to Splunk.
 
-Step 5: 
+Step 5: Then, the Ubuntu VM can be started with a GUI. The following are the configuration settings for the VM I used:
+	- Set the language as English.
+	- Choose the Ubuntu Server as the base for the installation.
+	- The interfaces the server will use to communicate with other machines are already configured.
+	- No proxy is required.
+	- Use an entire disk and set up the disk as an LVM group. Do not encrypt the LVM group with LUKS. 
+
+![Ubuntu VM Storage Configuration](../screenshots/ubuntu-VM-storage-config.png)
+
+Step 6: In profile configuration, I set the name for my user, my server name, username, and password. For my name I have chosen admin user and for my username I have chosen admin_user. I then chose a password for this user.
+
+![Ubuntu VM Profile Configuration](../screenshots/ubuntu-VM-profile-config.png)
+
+Step 7: I then installed OpenSSH server package to enable secure remote access to my server.
+
+Step 8: After configuring, I rebooted the VM and removed the disk from the virtual drive.
+
+Step 9: I am then asked for my login and am able to login successfully with my username (admin_user) and my password.
 
 Step : Since Splunk is hosted on my device, I found out my device's address on the host-only network so the Ubuntu VM can later send logs to Splunk. For my device, I downloaded the arm64.
 

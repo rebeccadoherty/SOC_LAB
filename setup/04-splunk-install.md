@@ -19,7 +19,7 @@
 	![Splunk login](../screenshots/splunk-login.png)
 	![Splunk homepage](../screenshots/homepage.png)
 
-6. Made sure the receiving port 9997 is still enabled by going to Settings, then Forwarding and receiving, then checking which port is under the Configure receiving section. When I navigated to this page, there was no port listed, so I added the default port 9997 for Splunk forwarders.
+6. I had to make sure the receiving port 9997 is enabled by going to Settings, then Forwarding and receiving, then checking which port is under the Configure receiving section. When I navigated to this page, there was no port listed, so I added the default port 9997 for Splunk forwarders.
 	![Splunk forwarding page](../screenshots/splunk-forwarding-page.png)
 	![Splunk added port](../screenshots/splunk-added-port.png)
 
