@@ -37,16 +37,22 @@ Step 6: In profile configuration, I set the name for my user, my server name, us
 
 Step 7: I then installed OpenSSH server package to enable secure remote access to my server.
 
-Step 8: After configuring, I rebooted the VM and removed the disk from the virtual drive.
+Step 8: After configuring, I rebooted the VM and removed the disk from the virtual drive to prevent the VM from booting into the installer again instead of the installed system.
 
 Step 9: I am then asked for my login and am able to login successfully with my username (admin_user) and my password.
 
 ![Ubuntu VM Login](../screenshots/ubuntu-VM-login.png)
 
-Step : Since Splunk is hosted on my device, I found out my device's address on the host-only network so the Ubuntu VM can later send logs to Splunk. For my device, I downloaded the arm64.
+Step 10: Next, I used the command sudo apt update && sudo apt upgrade -y to install all the newer versions of the software already on the Ubuntu VM.
 
-Step : I then removed the ISO from the VM's setting to prevent the VM from booting into the installer again instead of the installed system.
+Step 11: Then, I was able to use the ip a command to check all the network interfaces on the VM as well as their addresses. Both the adapters (NAT and host-only) seem to be working as both IP addresses appear in the results.
+
+Step 12: To be able to revert to the "default" VM, I then created a snapshot of the Ubuntu VM by powering off the VM (sudo shutdown now) and navigating to the Snapshots tab in VirtualBox. 
+
+![Ubuntu VM Baseline Snapshot](../screenshots/baseline-ubuntu-snapshot.png)
 
 ## Sources
 
-- https://ubuntu.com/download/server/thank-you?version=26.10&architecture=arm64&latest=true
+- Ubuntu Download: https://ubuntu.com/download/server/thank-you?version=26.10&architecture=arm64&latest=true
+- Ubuntu VM Setup: https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#3-install-your-image
+- Ubuntu Snapshot Tutorial: https://www.baeldung.com/linux/virtualbox-snapshots
