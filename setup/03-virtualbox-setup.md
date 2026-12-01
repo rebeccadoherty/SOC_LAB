@@ -41,6 +41,8 @@ Step 8: After configuring, I rebooted the VM and removed the disk from the virtu
 
 Step 9: I am then asked for my login and am able to login successfully with my username (admin_user) and my password.
 
+![Ubuntu VM Login](../screenshots/ubuntu-VM-login.png)
+
 Step : Since Splunk is hosted on my device, I found out my device's address on the host-only network so the Ubuntu VM can later send logs to Splunk. For my device, I downloaded the arm64.
 
 Step : I then removed the ISO from the VM's setting to prevent the VM from booting into the installer again instead of the installed system.
