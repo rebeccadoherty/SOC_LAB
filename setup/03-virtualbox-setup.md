@@ -1,11 +1,11 @@
 ## VirtualBox Setup
 
-# As I have previously downloaded VirtualBox for another project, there are no installation steps for this part of the process. This merely shows the setup of the VMs.
+Note: As I have previously downloaded VirtualBox for another project, there are no installation steps for this part of the process. This merely shows the setup of the VMs.
 
 ## Network Setup - Ubuntu VM
 
 Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
-	![Host-only network creation](Bex/cybersec/SOC_LAB/screenshots/host-only-network-creation)
+	![Host-only network creation](Bex/cybersec/SOC_LAB/screenshots/host-only-network-creation.png)
 
 Step 2: I then downloaded the Ubuntu ISO so that I could install Ubuntu onto the VM's virtual disk.
 
