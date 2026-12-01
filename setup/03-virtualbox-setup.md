@@ -5,7 +5,7 @@ Note: As I have previously downloaded VirtualBox for another project, there are 
 ## Network Setup - Ubuntu VM
 
 Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
-	![Host-only network creation](screenshots/host-only-network-creation.png)
+	![Host-only network creation](../screenshots/host-only-network-creation.png)
 
 Step 2: I then downloaded the Ubuntu ISO so that I could install Ubuntu onto the VM's virtual disk.
 
