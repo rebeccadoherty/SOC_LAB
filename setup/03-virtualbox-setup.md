@@ -2,3 +2,30 @@
 
 # As I have previously downloaded VirtualBox for another project, there are no installation steps for this part of the process. This merely shows the setup of the VMs.
 
+## Network Setup - Ubuntu VM
+
+Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
+	![Host-only network creation](Bex/cybersec/SOC_LAB/screenshots/host-only-network-creation)
+
+Step 2: I then downloaded the Ubuntu ISO so that I could install Ubuntu onto the VM's virtual disk.
+
+Step 3a: I then created a new VM in VirtualBox named linux-victim. This will serve as the Ubuntu *****. I configured the VM with the following settings:
+	- ISO Image: Ubuntu ARM64 ISO
+	- Unchecked Proceed with Unattended Installation
+	- Memory: 4096 MB
+	- CPUs: 2
+	- Disk Size: 40 GB
+
+Step 3b: The Ubuntu server only requires about 1-2 GB, but we opt for 4096 MB since we will have a log forwarder, web server, and a database. As for the disk, Ubuntu will only use about 5-8 GV. The rest of the disk is used for updates, logs, and the web app.
+
+Step 4: With the first adapter attached to NAT, the VM is able to access the Internet in order to download updates and the Splunk forwarder. The second adapter I attached to the host-only network I created previously so that the VM is on a private network with my device and my other VMs, which will keep any of my simulated attacks from affecting my actual network and allows logs to go to Splunk.
+
+Step 5: 
+
+Step : Since Splunk is hosted on my device, I found out my device's address on the host-only network so the Ubuntu VM can later send logs to Splunk. For my device, I downloaded the arm64.
+
+Step : I then removed the ISO from the VM's setting to prevent the VM from booting into the installer again instead of the installed system.
+
+## Sources
+
+- https://ubuntu.com/download/server/thank-you?version=26.10&architecture=arm64&latest=true
