@@ -10,11 +10,11 @@ Step 1: After opening VirtualBox, I navigated to the Network icon in the tool ba
 Step 2: I then downloaded the Ubuntu ISO so that I could install Ubuntu onto the VM's virtual disk.
 
 Step 3a: I then created a new VM in VirtualBox named linux-victim. This will serve as the Ubuntu machine that will later be attacked. I configured the VM with the following settings:
-	- ISO Image: Ubuntu ARM64 ISO
-	- Unchecked Proceed with Unattended Installation
-	- Memory: 4096 MB
-	- CPUs: 2
-	- Disk Size: 40 GB
+- ISO Image: Ubuntu ARM64 ISO
+- Unchecked Proceed with Unattended Installation
+- Memory: 4096 MB
+- CPUs: 2
+- Disk Size: 40 GB
 
 Step 3b: The Ubuntu server only requires about 1-2 GB, but we opt for 4096 MB since we will have a log forwarder, web server, and a database. As for the disk, Ubuntu will only use about 5-8 GB. The rest of the disk is used for updates, logs, and the web app.
 
