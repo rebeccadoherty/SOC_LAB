@@ -14,6 +14,7 @@ Step 2: I then navigated to splunk.com to download the Splunk Universal Forwarde
 Step 3: Next, I unpacked the .tgz file and started the Splunk forwarder in the Ubuntu VM terminal using the commands below. I ran into an error unpacking the .tgz, which is explored in the link below.
 
 sudo tar -xzf ~/splunkforwarder-*.tgz -C /opt
+
 sudo /opt/splunkforwarder/bin/splunk start --accept-license
 
 [TAR File Start Error](/TROUBLESHOOTING/01-splunkforwarder.txt)
