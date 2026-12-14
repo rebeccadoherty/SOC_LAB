@@ -2,7 +2,7 @@
 
 Note: As I have previously downloaded VirtualBox for another project, there are no installation steps for this part of the process. This merely shows the setup of the VMs.
 
-## Network Setup - Ubuntu VM
+# Network Setup - Ubuntu VM
 
 Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
 	![Host-only Network Creation](../screenshots/host-only-network-creation.png)
@@ -16,7 +16,7 @@ Step 3a: I then created a new VM in VirtualBox named linux-victim. This will ser
 	- CPUs: 2
 	- Disk Size: 40 GB
 
-Step 3b: The Ubuntu server only requires about 1-2 GB, but we opt for 4096 MB since we will have a log forwarder, web server, and a database. As for the disk, Ubuntu will only use about 5-8 GV. The rest of the disk is used for updates, logs, and the web app.
+Step 3b: The Ubuntu server only requires about 1-2 GB, but we opt for 4096 MB since we will have a log forwarder, web server, and a database. As for the disk, Ubuntu will only use about 5-8 GB. The rest of the disk is used for updates, logs, and the web app.
 
 ![Ubuntu VM Creation](../screenshots/ubuntu-VM-creation.png)
 
@@ -47,9 +47,29 @@ Step 10: Next, I used the command sudo apt update && sudo apt upgrade -y to inst
 
 Step 11: Then, I was able to use the ip a command to check all the network interfaces on the VM as well as their addresses. Both the adapters (NAT and host-only) seem to be working as both IP addresses appear in the results.
 
-Step 12: To be able to revert to the "default" VM, I then created a snapshot of the Ubuntu VM by powering off the VM (sudo shutdown now) and navigating to the Snapshots tab in VirtualBox. 
+Step 12: To be able to revert to the "default" VM, I then created a snapshot of the Ubuntu VM called baseline-ubuntu by powering off the VM (sudo shutdown now) and navigating to the Snapshots tab in VirtualBox. 
 
 ![Ubuntu VM Baseline Snapshot](../screenshots/baseline-ubuntu-snapshot.png)
+
+Step 13: To test that my baseline snapshot is working properly, I will use the test from the Ubuntu Snapshot Tutorial linked in the Sources section of this page. I first installed the hello package using the command: sudo apt install hello.
+
+![Ubuntu VM Baseline Snapshot](../screenshots/ubuntu-hellopkg-install.png)
+
+Step 14: To test successful package installation, I used the command: hello. This prints the message "Hello World!", indicating success.
+
+![Ubuntu VM Baseline Snapshot](../screenshots/hellopkg-test.png)
+
+Step 15: I then created a subdirectory in the home directory and a file called helloworld.txt to  containing the message "Just installed hello package." to later verify that my snapshot can properly restore any user files created.
+
+![Ubuntu VM Baseline Snapshot](../screenshots/helloworld-file.png)
+
+Step 16: I then shut down the Ubuntu VM to take a snapshot called "Hello Package Installed" of the current environment with the new subdirectory and file.
+
+![Ubuntu VM Baseline Snapshot](../screenshots/ubuntu-hellopkg-snapshot.png)
+
+Step : Next, I will have to install the Splunk forwarder on the Ubuntu VM. This procedure can be found in /SOC_LAB/setup/05-sysmon-and-forwarders.md
+
+## Network Setup - Splunk Forwarder in Ubuntu VM
 
 ## Sources
 
