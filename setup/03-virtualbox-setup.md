@@ -1,8 +1,8 @@
-## VirtualBox Setup
+# VirtualBox Setup
 
 Note: As I have previously downloaded VirtualBox for another project, there are no installation steps for this part of the process. This merely shows the setup of the VMs.
 
-# Network Setup - Ubuntu VM
+## Network Setup - Ubuntu VM
 
 Step 1: After opening VirtualBox, I navigated to the Network icon in the tool bar on the left. I then created a Host-only network.
 	![Host-only Network Creation](../screenshots/host-only-network-creation.png)
@@ -72,8 +72,6 @@ Step 17: After, restarting the Ubuntu VM with the hello package snapshot, I chec
 ![Ubuntu VM Baseline Snapshot](../screenshots/ubuntu-hellopkg-restore.png)
 
 Step 18: Next, I will have to install the Splunk forwarder on the Ubuntu VM. This procedure can be found in /SOC_LAB/setup/05-sysmon-and-forwarders.md
-
-## Network Setup - Splunk Forwarder in Ubuntu VM
 
 ## Sources
 

@@ -1,6 +1,6 @@
-#Sysmon & Forwarders Setup
+# Sysmon & Forwarders Setup
 
-##Splunk Forwarder
+## Splunk Forwarder
 
 Step 1: With the Ubuntu VM and Splunk running, I checked that the Ubuntu VM could reach my device using the device's lab address 192.168.56.2. I also checked all network interfaces and their IPv4 addresses. The ping was successful and all interfaces are showing up correctly.
 
@@ -16,7 +16,7 @@ Step 3: Next, I unpacked the .tgz file and started the Splunk forwarder in the U
 sudo tar -xzf ~/splunkforwarder-*.tgz -C /opt
 sudo /opt/splunkforwarder/bin/splunk start --accept-license
 
-[TAR File Start Error](TROUBLESHOOTING/01-splunkforwarder.txt)
+[TAR File Start Error](/TROUBLESHOOTING/01-splunkforwarder.txt)
 
 Step 4: 
 
