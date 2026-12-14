@@ -67,7 +67,11 @@ Step 16: I then shut down the Ubuntu VM to take a snapshot called "Hello Package
 
 ![Ubuntu VM Baseline Snapshot](../screenshots/ubuntu-hellopkg-snapshot.png)
 
-Step : Next, I will have to install the Splunk forwarder on the Ubuntu VM. This procedure can be found in /SOC_LAB/setup/05-sysmon-and-forwarders.md
+Step 17: After, restarting the Ubuntu VM with the hello package snapshot, I checked to see if the subdirectory and file were still there. Both were there and I checked the time to compare to the snapshot creation to show that they existed after the snapshot creation.
+
+![Ubuntu VM Baseline Snapshot](../screenshots/ubuntu-hellopkg-restore.png)
+
+Step 18: Next, I will have to install the Splunk forwarder on the Ubuntu VM. This procedure can be found in /SOC_LAB/setup/05-sysmon-and-forwarders.md
 
 ## Network Setup - Splunk Forwarder in Ubuntu VM
 
